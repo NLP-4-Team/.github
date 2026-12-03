@@ -8,7 +8,7 @@
 
 **게임 채팅 악성 발언을 맥락과 함께 판정하고 제재합니다**
 
-[**저장소**](https://github.com/NLP-4-Team/nlp-final-project) | [**사용 방법**](https://github.com/NLP-4-Team/nlp-final-project#7-사용-방법) | [**위키**](https://github.com/NLP-4-Team/nlp-final-project/wiki)
+[**저장소**](https://github.com/NLP-4-Team/nlp-final-project) | [**사용 방법**](https://github.com/NLP-4-Team/nlp-final-project#6-사용-방법) | [**위키**](https://github.com/NLP-4-Team/nlp-final-project/wiki)
 
 </div>
 
@@ -163,7 +163,7 @@ LLM 맥락 판정 → 악성이면 가리고 제재
 
 CleanChat을 사전만 쓰는 방식, LLM만 쓰는 방식과 같은 데이터로 비교합니다.
 
-결과는 아직 측정하지 않았습니다. 비교 방법과 지표는 [저장소 README](https://github.com/NLP-4-Team/nlp-final-project#6-실험)에 있습니다.
+결과는 아직 측정하지 않았습니다. 비교 방법과 지표는 [저장소 README](https://github.com/NLP-4-Team/nlp-final-project#5-실험)에 있습니다.
 
 <br>
 
@@ -184,7 +184,7 @@ CleanChat을 사전만 쓰는 방식, LLM만 쓰는 방식과 같은 데이터�
 
 - 사전에 있는 단어는 자기 자신에게 한 욕이나 농담도 차단합니다.
 - 지금 구현은 사람의 승인 없이 메시지를 가리고 채팅을 막습니다. 실제 서비스에 쓰려면 모더레이터가 판정을 확인하는 절차가 필요합니다.
-- 자세한 한계는 [저장소 README](https://github.com/NLP-4-Team/nlp-final-project#8-한계)에 있습니다.
+- 자세한 한계는 [저장소 README](https://github.com/NLP-4-Team/nlp-final-project#7-한계)에 있습니다.
 
 <br>
 
